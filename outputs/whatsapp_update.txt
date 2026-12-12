@@ -1,0 +1,5 @@
+Nova Institute PPC Update (2026-11-16 to 2026-11-29): 304 valid leads (21.7/day) at ₹542.51 CPVL from ₹164,922 spend.
+Target Status: NOT MET (21.71/day vs 25/day target; CPVL ₹542.51 <= ₹800).
+Key Issue: Performance Max CPVL is ₹1,543.68 (66 junk of 114 CRM leads), while Search MBA Admissions lost >81% rank share in W2 after Target CPA dropped to ₹400.
+Critical Alerts: 3 zero-lead tracking alerts on Nov 26 (Google Ads), 1 PMax overspend alert on Nov 20 (₹5,612 vs ₹4,000 budget), and 9 daily PMax CPVL >₹1,200 alerts.
+Approvals Needed: Approve restoring MBA Admissions Target CPA to ₹600 (+50%) and pausing Performance Max (pending human sign-off); Meta creative refresh recommended.

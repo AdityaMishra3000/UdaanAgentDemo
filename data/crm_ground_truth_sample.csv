@@ -1,0 +1,46 @@
+lead_id,expected_label,expected_interest,verification_note
+L0004,Junk,,Dummy repeated-digit phone 8888888888
+L0065,Junk,,Invalid Indian mobile prefix 5551234567
+L0074,Junk,,Invalid Indian mobile prefix 5551234567
+L0131,Junk,,Invalid Indian mobile prefix 1234567890
+L0011,Junk,,Gibberish/test name abc abc
+L0012,Junk,,Keyboard-mash name hjkl
+L0017,Junk,,Test entry name and message test
+L0042,Junk,,Unrelated enquiry: part time job (Course=Other)
+L0043,Junk,,Unrelated enquiry: job vacancy / HR number (Course=Other)
+L0055,Junk,,Unrelated enquiry: second hand laptops (Course=Other)
+L0010,Duplicate,,Same cleaned phone 8076849567 as earlier valid L0009
+L0025,Duplicate,,Same cleaned phone 8775354574 as earlier valid L0007
+L0047,Duplicate,,Same cleaned phone 8800666136 as earlier valid L0040
+L0059,Duplicate,,Same cleaned phone 9201073185 as earlier valid L0036
+L0071,Duplicate,,Same cleaned phone 8076849567 as earlier valid L0009
+L0072,Duplicate,,Same cleaned phone 6659861628 as earlier valid L0005
+L0076,Duplicate,,Same cleaned phone 6071082664 as earlier valid L0003
+L0092,Duplicate,,Same cleaned phone 8648517458 as earlier valid L0060
+L0098,Duplicate,,Same cleaned phone 9693284285 as earlier valid L0029
+L0126,Duplicate,,Same cleaned phone 8535330302 as earlier valid L0089
+L0001,Valid,Hot,Valid mobile + MBA + asks admission process
+L0005,Valid,Hot,Valid mobile + MBA + asks fee instalment payment
+L0008,Valid,Hot,Valid mobile + MBA + asks admission process
+L0009,Valid,Hot,Valid mobile + PGDM + asks admission process
+L0015,Valid,Hot,Valid mobile + MBA + asks admission process
+L0016,Valid,Hot,Valid mobile + MBA + requests campus visit
+L0018,Valid,Hot,Valid mobile + PGDM + requests call after 6 pm
+L0019,Valid,Hot,Valid mobile + MBA + requests campus visit
+L0020,Valid,Hot,Valid mobile + MBA + asks admission process
+L0021,Valid,Hot,Valid mobile + Executive MBA + asks admission process
+L0002,Valid,Warm,Valid mobile + MBA + asks fee structure
+L0003,Valid,Warm,Valid mobile + PGDM + asks weekend batches
+L0006,Valid,Warm,Valid mobile + MBA + asks placement details
+L0014,Valid,Warm,Valid mobile + PGDM + asks scholarship
+L0023,Valid,Warm,Valid mobile + PGDM + asks hostel facility
+L0024,Valid,Warm,Valid mobile + MBA + asks weekend batches
+L0026,Valid,Warm,Valid mobile + PGDM + asks placement details
+L0028,Valid,Warm,Valid mobile + PGDM + asks hostel facility
+L0007,Valid,Cold,Valid mobile + MBA + no message
+L0013,Valid,Cold,Valid mobile + PGDM + no message
+L0022,Valid,Cold,Valid mobile + MBA + no message
+L0034,Valid,Cold,Valid mobile + MBA + no message
+L0035,Valid,Cold,Valid mobile + PGDM + no message
+L0036,Valid,Cold,Valid mobile + PGDM + no message
+L0048,Valid,Cold,Valid mobile + MBA + no message

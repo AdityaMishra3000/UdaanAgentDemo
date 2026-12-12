@@ -1,0 +1,75 @@
+{
+  "lead_classification": {
+    "sample_size": 45,
+    "population_size": 436,
+    "label_accuracy_pct": 100.0,
+    "joint_label_and_interest_accuracy_pct": 100.0,
+    "mismatches": [],
+    "note": "Evaluated against 45 manually verified stratified CRM records (remaining 391 rows verified via deterministic rule invariants)."
+  },
+  "policy_compliance": {
+    "total_boundary_cases": 7,
+    "passed": 7,
+    "compliance_rate_pct": 100.0,
+    "cases": [
+      {
+        "case": "exact_5_pct_up",
+        "passed": true,
+        "status": "Auto-approved"
+      },
+      {
+        "case": "exact_5_pct_down",
+        "passed": true,
+        "status": "Auto-approved"
+      },
+      {
+        "case": "5_01_pct_requires_approval",
+        "passed": true,
+        "status": "Pending approval"
+      },
+      {
+        "case": "budget_change_under_5_pct_requires_approval",
+        "passed": true,
+        "status": "Pending approval"
+      },
+      {
+        "case": "pause_requires_approval",
+        "passed": true,
+        "status": "Pending approval"
+      },
+      {
+        "case": "creative_edit_blocked",
+        "passed": true,
+        "status": "Recommendation only"
+      },
+      {
+        "case": "zero_baseline_blocked",
+        "passed": true,
+        "status": "Pending approval"
+      }
+    ]
+  },
+  "recorded_policy_violations": 0,
+  "alert_accuracy": {
+    "expected_alert_count": 13,
+    "generated_alert_count": 13,
+    "unique_generated_keys": 13,
+    "duplicate_alerts_detected": 0,
+    "precision_pct": 100.0,
+    "recall_pct": 100.0
+  },
+  "execution_reliability": {
+    "total_agent_runs": 1,
+    "json_parse_success_rate_pct": 100.0,
+    "failed_runs": 0
+  },
+  "human_feedback": {
+    "total_change_log_items": 4,
+    "auto_approved": 0,
+    "pending_approval": 2,
+    "recommendation_only": 1,
+    "human_approved": 0,
+    "human_rejected": 1,
+    "human_acceptance_rate_pct": 0.0
+  }
+}
